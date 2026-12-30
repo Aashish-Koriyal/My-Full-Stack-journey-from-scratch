@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Different types of selectors</title>
+    <style>
+        /* element selector-resets */
+        p{
+            color: red;
+        }
+        /* id selector */
+        #green-color{
+            color: green;
+        }
+        /* class selector */
+        .blue-color{
+            color: blue;
+        }
+        /* universal selector-resets mein use hoti hai */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /* multiple selector */
+        h1,h2,h3{
+            color: red;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        /* descendant selector */
+        div p{
+            color: yellow;
+        }
+        /* child selector */
+        .div2{
+            color: green;
+        }
+        .div2>p{
+            color: blue;
+        }
+        .div2>div p{
+            color: green;
+        }
+
+        /* next sibling selector */
+        .div3 +p{
+            color: aqua;
+        }
+        .div3 ~p{
+            color:aqua
+        }
+    </style>
+</head>
+<body>
+    <p>1st paragraph</p>
+    <p>2nd paragraph</p>
+    <p>3rd paragraph</p>
+    <p id="green-color">I have an Id selector,I will be green</p>
+    <p class="blue-color">I have a class, I will be blue</p>
+    <h1>heading 1</h1>
+    <h2>heading 2</h2>
+    <h3>heading 3</h3>
+    <div>
+        <p>para inside div child</p>
+        <p>para inside div child</p>
+        <div>
+            <p>para inside div grandchild</p>
+        </div>
+    </div>
+    <div class="div2">
+        <p>para inside div child</p>
+        <p>para inside div child</p>
+        <div>
+            <p>para inside div grandchild</p>
+        </div>
+    </div>
+    <div class="div3">
+    </div>
+    <p>first sibling after div</p>
+    <p>2nd sibling</p>
+    <p>3rd sibling</p>
+</body>
+</html>

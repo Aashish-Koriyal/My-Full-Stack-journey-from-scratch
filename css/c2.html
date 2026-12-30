@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS concept experiment</title>
+    <style>
+        /* to understand cascading-always the last one will apply */
+        body{
+            color: aqua;
+        }
+        .cascade-para{
+            color: red;
+        }
+        .cascade-para{
+            color: blue;
+        }
+        .specificity-para{
+            color: yellow !important; /*!important remove karke try karo*/
+        }
+        #specificity-para{ /*try to comment it*/
+            color: green;
+        }
+
+    </style>
+</head>
+<body>
+    <p class="cascade-para">This paragraph is to show cascading</p>
+    <p>This is showing property inheritance kuch properties inherit hoti hai</p>
+    <p class="specificity-para" id="specificity-para" style="color: black;">To show the css specificity</p>
+    <p class="specificity-para" id="specificity-para">specificity between class id and element</p>
+</body>
+</html>

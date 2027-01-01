@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playing with Borders</title>
+    <style>
+        /* In borders we have
+        borderstyle
+        borderwidth
+        bordercolor
+        borderradius
+        seperate border properties */
+        .dotted-borders{
+            border-style: dotted;
+            border-width: 2px;
+            border-color: black;
+        }
+        .normal-borders{
+            border: solid red 2px;
+        }
+        .dashed-borders{
+            border: dashed blue 2px
+        }
+        .rounded-border-sm{
+            border: solid pink 2px;
+            border-radius: 5px;
+        }
+        .rounded-border-md{
+            border:solid green 2px;
+            border-radius: 15px;
+        }
+        .rounded-and-thick{
+            border: solid orange 5px;
+            border-radius: 10px;
+        }
+        .bottom-border{
+            border-bottom: solid 2px;
+        }
+    </style>
+</head>
+<body>
+    <p class="dotted-borders">I have dotted borders</p>
+    <p class="normal-borders">I got normal borders</p>
+    <p class="dashed-borders">I have dashedd borders</p>
+    <p class="rounded-border-sm">I have a little rounded borders</p>
+    <p class="rounded-border-md">I have medium rounded borders</p>
+    <p class="rounded-and-thick">I have rounded and thick borders</p>
+    <p class="bottom-border">I only got the bottom border</p>
+</body>
+</html>

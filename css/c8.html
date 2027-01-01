@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box model in css</title>
+    <style>
+        /* box model states that every css element is enclosed within a box having
+        content
+        padding
+        border
+        margin */
+        /* there is one more concept related to width and height that the width height is limited to the content only
+        the total width includes the padding and border also 
+        as to solve this and include the padding and border in the width and height you can use the box sizing property*/
+        /* one more concept is realted to margin collapse that when the vertical margin overlap greater one wins the match */
+
+        .border-box{
+            box-sizing: border-box;
+        }
+        .container{
+            background-color: yellow;
+            color: red;
+            text-align: center;
+            width: 300px;
+            height: 300px;
+            margin-bottom: 10px;
+            padding: 10px;
+            border: solid 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container ">without border box</div>
+    <div class="container border-box">Border box is applied here</div>
+</body>
+</html>
